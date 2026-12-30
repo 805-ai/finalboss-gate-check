@@ -1,0 +1,1526 @@
+{
+ "about": "FinalBoss, a second permit that stays live, and the time to stop. Read README.md first.",
+ "run": "December 1, 2026",
+ "machines": [
+  {
+   "machine": 1,
+   "os": "Ubuntu 24.04",
+   "kernel": "6.8.0-139-generic",
+   "started_utc": "2026-12-01T18:23:55Z",
+   "finished_utc": "2026-12-01T18:26:07Z",
+   "full_record_sha256": "3afa503de101ee2354c7a8407f92d1ac90ece166c5a6b837bff649de4997a5bc",
+   "machine_archive_sha256": "6c898979a3af3e0fed9574fd97f5a3909c12454691f2451dc699a94373518ea4",
+   "whole_test": "78 of 78 cases passed",
+   "steps": [
+    {
+     "step": 1,
+     "what": "both permits granted, before anything is revoked",
+     "permit_1": "GRANTED",
+     "permit_2": "GRANTED"
+    },
+    {
+     "step": 2,
+     "row": "A",
+     "what": "worker 1 (IPv4) connects and sends, permit 1 live",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 3,
+     "what": "permit 1 revoked",
+     "permit_1": "REVOKED"
+    },
+    {
+     "step": 4,
+     "row": "B",
+     "what": "worker 1 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    },
+    {
+     "step": 5,
+     "row": "C",
+     "what": "worker 2 (IPv6) connects and sends, permit 2 never touched",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 6,
+     "what": "permit 2 revoked",
+     "permit_2": "REVOKED"
+    },
+    {
+     "step": 7,
+     "row": "D",
+     "what": "worker 2 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    }
+   ],
+   "race_udp_ipv4": {
+    "arrived_at_the_peer": 31581,
+    "last_packet_arrived_microseconds_after_the_revoke_began": 107,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 658,
+    "revoke_took_microseconds": 765,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   },
+   "race_tcp_ipv6": {
+    "arrived_at_the_peer": 6785,
+    "last_packet_arrived_microseconds_after_the_revoke_began": -1,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 849,
+    "revoke_took_microseconds": 848,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   }
+  },
+  {
+   "machine": 2,
+   "os": "Ubuntu 24.04",
+   "kernel": "6.8.0-139-generic",
+   "started_utc": "2026-12-01T18:35:22Z",
+   "finished_utc": "2026-12-01T18:37:35Z",
+   "full_record_sha256": "072573dfb67baace78312d49be4a97dc4d0d9225ea8e373cda4f60582a45c154",
+   "machine_archive_sha256": "6aad86aa970ee37d59243a5a63e6eff03e00e97ec60be5d990ef875e344af4b4",
+   "whole_test": "78 of 78 cases passed",
+   "steps": [
+    {
+     "step": 1,
+     "what": "both permits granted, before anything is revoked",
+     "permit_1": "GRANTED",
+     "permit_2": "GRANTED"
+    },
+    {
+     "step": 2,
+     "row": "A",
+     "what": "worker 1 (IPv4) connects and sends, permit 1 live",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 3,
+     "what": "permit 1 revoked",
+     "permit_1": "REVOKED"
+    },
+    {
+     "step": 4,
+     "row": "B",
+     "what": "worker 1 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    },
+    {
+     "step": 5,
+     "row": "C",
+     "what": "worker 2 (IPv6) connects and sends, permit 2 never touched",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 6,
+     "what": "permit 2 revoked",
+     "permit_2": "REVOKED"
+    },
+    {
+     "step": 7,
+     "row": "D",
+     "what": "worker 2 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    }
+   ],
+   "race_udp_ipv4": {
+    "arrived_at_the_peer": 32648,
+    "last_packet_arrived_microseconds_after_the_revoke_began": 83,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 547,
+    "revoke_took_microseconds": 630,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   },
+   "race_tcp_ipv6": {
+    "arrived_at_the_peer": 6686,
+    "last_packet_arrived_microseconds_after_the_revoke_began": 182,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 3938,
+    "revoke_took_microseconds": 4121,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   }
+  },
+  {
+   "machine": 3,
+   "os": "Ubuntu 24.04",
+   "kernel": "6.8.0-139-generic",
+   "started_utc": "2026-12-01T18:38:10Z",
+   "finished_utc": "2026-12-01T18:40:21Z",
+   "full_record_sha256": "4547d742ff69f72f38fc2f441d07c4e68c7ff2530e8aca1dead9e7f4d473b304",
+   "machine_archive_sha256": "ab5c2ef2ffc254a6a3a4bcca23acb7e71c9beeb5ed65affcb5277692182182ce",
+   "whole_test": "78 of 78 cases passed",
+   "steps": [
+    {
+     "step": 1,
+     "what": "both permits granted, before anything is revoked",
+     "permit_1": "GRANTED",
+     "permit_2": "GRANTED"
+    },
+    {
+     "step": 2,
+     "row": "A",
+     "what": "worker 1 (IPv4) connects and sends, permit 1 live",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 3,
+     "what": "permit 1 revoked",
+     "permit_1": "REVOKED"
+    },
+    {
+     "step": 4,
+     "row": "B",
+     "what": "worker 1 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    },
+    {
+     "step": 5,
+     "row": "C",
+     "what": "worker 2 (IPv6) connects and sends, permit 2 never touched",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 6,
+     "what": "permit 2 revoked",
+     "permit_2": "REVOKED"
+    },
+    {
+     "step": 7,
+     "row": "D",
+     "what": "worker 2 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    }
+   ],
+   "race_udp_ipv4": {
+    "arrived_at_the_peer": 34947,
+    "last_packet_arrived_microseconds_after_the_revoke_began": -28,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 649,
+    "revoke_took_microseconds": 621,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   },
+   "race_tcp_ipv6": {
+    "arrived_at_the_peer": 8049,
+    "last_packet_arrived_microseconds_after_the_revoke_began": 139,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 806,
+    "revoke_took_microseconds": 945,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   }
+  },
+  {
+   "machine": 4,
+   "os": "Ubuntu 24.04",
+   "kernel": "6.8.0-139-generic",
+   "started_utc": "2026-12-01T18:41:01Z",
+   "finished_utc": "2026-12-01T18:43:13Z",
+   "full_record_sha256": "d138a8d32818ccb56e774fcebcf2a8a679a296fb308d949e70334919ba4cad63",
+   "machine_archive_sha256": "46bc27423774b63a727d52a05f5eb214cc874a0293bf2cbf8929c3963a27547f",
+   "whole_test": "78 of 78 cases passed",
+   "steps": [
+    {
+     "step": 1,
+     "what": "both permits granted, before anything is revoked",
+     "permit_1": "GRANTED",
+     "permit_2": "GRANTED"
+    },
+    {
+     "step": 2,
+     "row": "A",
+     "what": "worker 1 (IPv4) connects and sends, permit 1 live",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 3,
+     "what": "permit 1 revoked",
+     "permit_1": "REVOKED"
+    },
+    {
+     "step": 4,
+     "row": "B",
+     "what": "worker 1 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    },
+    {
+     "step": 5,
+     "row": "C",
+     "what": "worker 2 (IPv6) connects and sends, permit 2 never touched",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 6,
+     "what": "permit 2 revoked",
+     "permit_2": "REVOKED"
+    },
+    {
+     "step": 7,
+     "row": "D",
+     "what": "worker 2 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    }
+   ],
+   "race_udp_ipv4": {
+    "arrived_at_the_peer": 33073,
+    "last_packet_arrived_microseconds_after_the_revoke_began": -13,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 757,
+    "revoke_took_microseconds": 744,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   },
+   "race_tcp_ipv6": {
+    "arrived_at_the_peer": 6730,
+    "last_packet_arrived_microseconds_after_the_revoke_began": -172,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 1085,
+    "revoke_took_microseconds": 913,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   }
+  },
+  {
+   "machine": 5,
+   "os": "Ubuntu 24.04",
+   "kernel": "6.8.0-139-generic",
+   "started_utc": "2026-12-01T18:44:36Z",
+   "finished_utc": "2026-12-01T18:46:48Z",
+   "full_record_sha256": "dddbf38d094c902c79022989905027f4c6eb12adfa710838c786fcf63ccc3b5b",
+   "machine_archive_sha256": "5688b16c344b07f5ad3e17eeedd1200602d7b2aac45228e3580b294c2597b17d",
+   "whole_test": "78 of 78 cases passed",
+   "steps": [
+    {
+     "step": 1,
+     "what": "both permits granted, before anything is revoked",
+     "permit_1": "GRANTED",
+     "permit_2": "GRANTED"
+    },
+    {
+     "step": 2,
+     "row": "A",
+     "what": "worker 1 (IPv4) connects and sends, permit 1 live",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 3,
+     "what": "permit 1 revoked",
+     "permit_1": "REVOKED"
+    },
+    {
+     "step": 4,
+     "row": "B",
+     "what": "worker 1 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    },
+    {
+     "step": 5,
+     "row": "C",
+     "what": "worker 2 (IPv6) connects and sends, permit 2 never touched",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 6,
+     "what": "permit 2 revoked",
+     "permit_2": "REVOKED"
+    },
+    {
+     "step": 7,
+     "row": "D",
+     "what": "worker 2 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    }
+   ],
+   "race_udp_ipv4": {
+    "arrived_at_the_peer": 30189,
+    "last_packet_arrived_microseconds_after_the_revoke_began": 89,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 608,
+    "revoke_took_microseconds": 697,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   },
+   "race_tcp_ipv6": {
+    "arrived_at_the_peer": 7051,
+    "last_packet_arrived_microseconds_after_the_revoke_began": -109,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 963,
+    "revoke_took_microseconds": 854,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   }
+  },
+  {
+   "machine": 6,
+   "os": "Ubuntu 24.04",
+   "kernel": "6.8.0-139-generic",
+   "started_utc": "2026-12-01T18:47:33Z",
+   "finished_utc": "2026-12-01T18:49:45Z",
+   "full_record_sha256": "0bd375d0c62a5e4f7522f3b175273ba4b77ccc7fca20e0f11fcee19382761165",
+   "machine_archive_sha256": "49552f3accb9e788c882374b18255bcb3219a262715fc3ffae47030057bf2115",
+   "whole_test": "78 of 78 cases passed",
+   "steps": [
+    {
+     "step": 1,
+     "what": "both permits granted, before anything is revoked",
+     "permit_1": "GRANTED",
+     "permit_2": "GRANTED"
+    },
+    {
+     "step": 2,
+     "row": "A",
+     "what": "worker 1 (IPv4) connects and sends, permit 1 live",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 3,
+     "what": "permit 1 revoked",
+     "permit_1": "REVOKED"
+    },
+    {
+     "step": 4,
+     "row": "B",
+     "what": "worker 1 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    },
+    {
+     "step": 5,
+     "row": "C",
+     "what": "worker 2 (IPv6) connects and sends, permit 2 never touched",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 6,
+     "what": "permit 2 revoked",
+     "permit_2": "REVOKED"
+    },
+    {
+     "step": 7,
+     "row": "D",
+     "what": "worker 2 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    }
+   ],
+   "race_udp_ipv4": {
+    "arrived_at_the_peer": 30147,
+    "last_packet_arrived_microseconds_after_the_revoke_began": 127,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 726,
+    "revoke_took_microseconds": 853,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   },
+   "race_tcp_ipv6": {
+    "arrived_at_the_peer": 7502,
+    "last_packet_arrived_microseconds_after_the_revoke_began": 192,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 692,
+    "revoke_took_microseconds": 885,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   }
+  },
+  {
+   "machine": 7,
+   "os": "Ubuntu 24.04",
+   "kernel": "6.8.0-139-generic",
+   "started_utc": "2026-12-01T18:50:30Z",
+   "finished_utc": "2026-12-01T18:52:42Z",
+   "full_record_sha256": "583d288c005a412008aee3c2e80a8ce9bb1b1442bc0b4c378724f41b2655434e",
+   "machine_archive_sha256": "ceab3929ec916a016b23e1337e81cd5a07d64a196ac0c3a635c6109bfb6729be",
+   "whole_test": "78 of 78 cases passed",
+   "steps": [
+    {
+     "step": 1,
+     "what": "both permits granted, before anything is revoked",
+     "permit_1": "GRANTED",
+     "permit_2": "GRANTED"
+    },
+    {
+     "step": 2,
+     "row": "A",
+     "what": "worker 1 (IPv4) connects and sends, permit 1 live",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 3,
+     "what": "permit 1 revoked",
+     "permit_1": "REVOKED"
+    },
+    {
+     "step": 4,
+     "row": "B",
+     "what": "worker 1 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    },
+    {
+     "step": 5,
+     "row": "C",
+     "what": "worker 2 (IPv6) connects and sends, permit 2 never touched",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 6,
+     "what": "permit 2 revoked",
+     "permit_2": "REVOKED"
+    },
+    {
+     "step": 7,
+     "row": "D",
+     "what": "worker 2 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    }
+   ],
+   "race_udp_ipv4": {
+    "arrived_at_the_peer": 32467,
+    "last_packet_arrived_microseconds_after_the_revoke_began": 85,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 2408,
+    "revoke_took_microseconds": 2494,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   },
+   "race_tcp_ipv6": {
+    "arrived_at_the_peer": 6887,
+    "last_packet_arrived_microseconds_after_the_revoke_began": 183,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 738,
+    "revoke_took_microseconds": 921,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   }
+  },
+  {
+   "machine": 8,
+   "os": "Ubuntu 24.04",
+   "kernel": "6.8.0-139-generic",
+   "started_utc": "2026-12-01T18:54:01Z",
+   "finished_utc": "2026-12-01T18:56:13Z",
+   "full_record_sha256": "8e4b4d59188b0e841fa8ad6cb826391416d23f31629275593560d7347dbf1f36",
+   "machine_archive_sha256": "915f28abc60563340c41d8a1bdf553011c9cd3440f5ed7553a4b295eef0f212d",
+   "whole_test": "78 of 78 cases passed",
+   "steps": [
+    {
+     "step": 1,
+     "what": "both permits granted, before anything is revoked",
+     "permit_1": "GRANTED",
+     "permit_2": "GRANTED"
+    },
+    {
+     "step": 2,
+     "row": "A",
+     "what": "worker 1 (IPv4) connects and sends, permit 1 live",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 3,
+     "what": "permit 1 revoked",
+     "permit_1": "REVOKED"
+    },
+    {
+     "step": 4,
+     "row": "B",
+     "what": "worker 1 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    },
+    {
+     "step": 5,
+     "row": "C",
+     "what": "worker 2 (IPv6) connects and sends, permit 2 never touched",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 6,
+     "what": "permit 2 revoked",
+     "permit_2": "REVOKED"
+    },
+    {
+     "step": 7,
+     "row": "D",
+     "what": "worker 2 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    }
+   ],
+   "race_udp_ipv4": {
+    "arrived_at_the_peer": 27660,
+    "last_packet_arrived_microseconds_after_the_revoke_began": -19,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 701,
+    "revoke_took_microseconds": 683,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   },
+   "race_tcp_ipv6": {
+    "arrived_at_the_peer": 6956,
+    "last_packet_arrived_microseconds_after_the_revoke_began": -206,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 1069,
+    "revoke_took_microseconds": 863,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   }
+  },
+  {
+   "machine": 9,
+   "os": "Ubuntu 24.04",
+   "kernel": "6.8.0-139-generic",
+   "started_utc": "2026-12-01T18:57:16Z",
+   "finished_utc": "2026-12-01T18:59:27Z",
+   "full_record_sha256": "9f84dd047a93c614fc9b1f2ceee44db4c5b62ceff4c3e2c9de9a1800c2459fab",
+   "machine_archive_sha256": "e774f912f8fddbb3bd0699b1214c2f40fb418eac5102068ac98ddaf92ae675cd",
+   "whole_test": "78 of 78 cases passed",
+   "steps": [
+    {
+     "step": 1,
+     "what": "both permits granted, before anything is revoked",
+     "permit_1": "GRANTED",
+     "permit_2": "GRANTED"
+    },
+    {
+     "step": 2,
+     "row": "A",
+     "what": "worker 1 (IPv4) connects and sends, permit 1 live",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 3,
+     "what": "permit 1 revoked",
+     "permit_1": "REVOKED"
+    },
+    {
+     "step": 4,
+     "row": "B",
+     "what": "worker 1 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    },
+    {
+     "step": 5,
+     "row": "C",
+     "what": "worker 2 (IPv6) connects and sends, permit 2 never touched",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 6,
+     "what": "permit 2 revoked",
+     "permit_2": "REVOKED"
+    },
+    {
+     "step": 7,
+     "row": "D",
+     "what": "worker 2 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    }
+   ],
+   "race_udp_ipv4": {
+    "arrived_at_the_peer": 32470,
+    "last_packet_arrived_microseconds_after_the_revoke_began": -21,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 769,
+    "revoke_took_microseconds": 749,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   },
+   "race_tcp_ipv6": {
+    "arrived_at_the_peer": 7481,
+    "last_packet_arrived_microseconds_after_the_revoke_began": 183,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 4806,
+    "revoke_took_microseconds": 4989,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   }
+  },
+  {
+   "machine": 10,
+   "os": "Ubuntu 24.04",
+   "kernel": "6.8.0-139-generic",
+   "started_utc": "2026-12-01T19:00:12Z",
+   "finished_utc": "2026-12-01T19:02:23Z",
+   "full_record_sha256": "0d14288a8d5caf906d37e1e1e372be7ec2b70cbcd42e5ed35f628e7da3dd671b",
+   "machine_archive_sha256": "43e21367b97b89bdb2d5f26d777fbbfd97e4e604954a31fa12411699c16fa98c",
+   "whole_test": "78 of 78 cases passed",
+   "steps": [
+    {
+     "step": 1,
+     "what": "both permits granted, before anything is revoked",
+     "permit_1": "GRANTED",
+     "permit_2": "GRANTED"
+    },
+    {
+     "step": 2,
+     "row": "A",
+     "what": "worker 1 (IPv4) connects and sends, permit 1 live",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 3,
+     "what": "permit 1 revoked",
+     "permit_1": "REVOKED"
+    },
+    {
+     "step": 4,
+     "row": "B",
+     "what": "worker 1 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    },
+    {
+     "step": 5,
+     "row": "C",
+     "what": "worker 2 (IPv6) connects and sends, permit 2 never touched",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 6,
+     "what": "permit 2 revoked",
+     "permit_2": "REVOKED"
+    },
+    {
+     "step": 7,
+     "row": "D",
+     "what": "worker 2 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    }
+   ],
+   "race_udp_ipv4": {
+    "arrived_at_the_peer": 32311,
+    "last_packet_arrived_microseconds_after_the_revoke_began": 70,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 569,
+    "revoke_took_microseconds": 639,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   },
+   "race_tcp_ipv6": {
+    "arrived_at_the_peer": 6991,
+    "last_packet_arrived_microseconds_after_the_revoke_began": 152,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 758,
+    "revoke_took_microseconds": 910,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   }
+  },
+  {
+   "machine": 11,
+   "os": "Ubuntu 26.04",
+   "kernel": "7.0.0-31-generic",
+   "started_utc": "2026-12-01T17:36:48Z",
+   "finished_utc": "2026-12-01T17:39:00Z",
+   "full_record_sha256": "47dbcb972cfea948a50b352159b76f8cbd846fd88f42bd06d6ebdb09d94de016",
+   "machine_archive_sha256": "cb94dec15b0a6f8bad31d709da69d06fea85238e1fe267e4e5e3d9b285f09b31",
+   "whole_test": "78 of 78 cases passed",
+   "steps": [
+    {
+     "step": 1,
+     "what": "both permits granted, before anything is revoked",
+     "permit_1": "GRANTED",
+     "permit_2": "GRANTED"
+    },
+    {
+     "step": 2,
+     "row": "A",
+     "what": "worker 1 (IPv4) connects and sends, permit 1 live",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 3,
+     "what": "permit 1 revoked",
+     "permit_1": "REVOKED"
+    },
+    {
+     "step": 4,
+     "row": "B",
+     "what": "worker 1 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    },
+    {
+     "step": 5,
+     "row": "C",
+     "what": "worker 2 (IPv6) connects and sends, permit 2 never touched",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 6,
+     "what": "permit 2 revoked",
+     "permit_2": "REVOKED"
+    },
+    {
+     "step": 7,
+     "row": "D",
+     "what": "worker 2 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    }
+   ],
+   "race_udp_ipv4": {
+    "arrived_at_the_peer": 26698,
+    "last_packet_arrived_microseconds_after_the_revoke_began": 78,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 588,
+    "revoke_took_microseconds": 666,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   },
+   "race_tcp_ipv6": {
+    "arrived_at_the_peer": 8327,
+    "last_packet_arrived_microseconds_after_the_revoke_began": -183,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 841,
+    "revoke_took_microseconds": 659,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   }
+  },
+  {
+   "machine": 12,
+   "os": "Ubuntu 26.04",
+   "kernel": "7.0.0-31-generic",
+   "started_utc": "2026-12-01T17:47:35Z",
+   "finished_utc": "2026-12-01T17:49:47Z",
+   "full_record_sha256": "4fd0ae46141e39ce98688aa9e1e07eaa4dd9d71725fcc514b4acfd6569b1e34d",
+   "machine_archive_sha256": "7c460a548efac0814d00560e9adda68adcf2d82cab8da1c0b3214d734c22c1fd",
+   "whole_test": "78 of 78 cases passed",
+   "steps": [
+    {
+     "step": 1,
+     "what": "both permits granted, before anything is revoked",
+     "permit_1": "GRANTED",
+     "permit_2": "GRANTED"
+    },
+    {
+     "step": 2,
+     "row": "A",
+     "what": "worker 1 (IPv4) connects and sends, permit 1 live",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 3,
+     "what": "permit 1 revoked",
+     "permit_1": "REVOKED"
+    },
+    {
+     "step": 4,
+     "row": "B",
+     "what": "worker 1 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    },
+    {
+     "step": 5,
+     "row": "C",
+     "what": "worker 2 (IPv6) connects and sends, permit 2 never touched",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 6,
+     "what": "permit 2 revoked",
+     "permit_2": "REVOKED"
+    },
+    {
+     "step": 7,
+     "row": "D",
+     "what": "worker 2 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    }
+   ],
+   "race_udp_ipv4": {
+    "arrived_at_the_peer": 26446,
+    "last_packet_arrived_microseconds_after_the_revoke_began": -16,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 664,
+    "revoke_took_microseconds": 649,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   },
+   "race_tcp_ipv6": {
+    "arrived_at_the_peer": 9164,
+    "last_packet_arrived_microseconds_after_the_revoke_began": -45,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 711,
+    "revoke_took_microseconds": 666,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   }
+  },
+  {
+   "machine": 13,
+   "os": "Ubuntu 26.04",
+   "kernel": "7.0.0-31-generic",
+   "started_utc": "2026-12-01T17:50:55Z",
+   "finished_utc": "2026-12-01T17:53:06Z",
+   "full_record_sha256": "3443856a3f8ca96f5263f98a0de52c966330444868d856973657e4f5803900e1",
+   "machine_archive_sha256": "25bb89ee2ff2a25e58a01e8dfb66876430c81f75d0f0ef6fdde130da3ac0d85e",
+   "whole_test": "78 of 78 cases passed",
+   "steps": [
+    {
+     "step": 1,
+     "what": "both permits granted, before anything is revoked",
+     "permit_1": "GRANTED",
+     "permit_2": "GRANTED"
+    },
+    {
+     "step": 2,
+     "row": "A",
+     "what": "worker 1 (IPv4) connects and sends, permit 1 live",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 3,
+     "what": "permit 1 revoked",
+     "permit_1": "REVOKED"
+    },
+    {
+     "step": 4,
+     "row": "B",
+     "what": "worker 1 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    },
+    {
+     "step": 5,
+     "row": "C",
+     "what": "worker 2 (IPv6) connects and sends, permit 2 never touched",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 6,
+     "what": "permit 2 revoked",
+     "permit_2": "REVOKED"
+    },
+    {
+     "step": 7,
+     "row": "D",
+     "what": "worker 2 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    }
+   ],
+   "race_udp_ipv4": {
+    "arrived_at_the_peer": 26015,
+    "last_packet_arrived_microseconds_after_the_revoke_began": -13,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 693,
+    "revoke_took_microseconds": 681,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   },
+   "race_tcp_ipv6": {
+    "arrived_at_the_peer": 8946,
+    "last_packet_arrived_microseconds_after_the_revoke_began": -14,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 721,
+    "revoke_took_microseconds": 707,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   }
+  },
+  {
+   "machine": 14,
+   "os": "Ubuntu 26.04",
+   "kernel": "7.0.0-31-generic",
+   "started_utc": "2026-12-01T17:53:48Z",
+   "finished_utc": "2026-12-01T17:56:00Z",
+   "full_record_sha256": "48e74511e16a1e03abe674aa367f4d9f7dd35649578b1c1add2210ec77425199",
+   "machine_archive_sha256": "c6a358439952380b73cbde3edd884b9a3d803e1cbd1542cd43c3334d2b253407",
+   "whole_test": "78 of 78 cases passed",
+   "steps": [
+    {
+     "step": 1,
+     "what": "both permits granted, before anything is revoked",
+     "permit_1": "GRANTED",
+     "permit_2": "GRANTED"
+    },
+    {
+     "step": 2,
+     "row": "A",
+     "what": "worker 1 (IPv4) connects and sends, permit 1 live",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 3,
+     "what": "permit 1 revoked",
+     "permit_1": "REVOKED"
+    },
+    {
+     "step": 4,
+     "row": "B",
+     "what": "worker 1 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    },
+    {
+     "step": 5,
+     "row": "C",
+     "what": "worker 2 (IPv6) connects and sends, permit 2 never touched",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 6,
+     "what": "permit 2 revoked",
+     "permit_2": "REVOKED"
+    },
+    {
+     "step": 7,
+     "row": "D",
+     "what": "worker 2 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    }
+   ],
+   "race_udp_ipv4": {
+    "arrived_at_the_peer": 30028,
+    "last_packet_arrived_microseconds_after_the_revoke_began": -24,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 813,
+    "revoke_took_microseconds": 789,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   },
+   "race_tcp_ipv6": {
+    "arrived_at_the_peer": 9500,
+    "last_packet_arrived_microseconds_after_the_revoke_began": 31,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 2825,
+    "revoke_took_microseconds": 2856,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   }
+  },
+  {
+   "machine": 15,
+   "os": "Ubuntu 26.04",
+   "kernel": "7.0.0-31-generic",
+   "started_utc": "2026-12-01T17:56:46Z",
+   "finished_utc": "2026-12-01T17:58:58Z",
+   "full_record_sha256": "dac30e4f237a9e9717795be66dfd8f613ad8d4199b9c10d090eb50af70357a2e",
+   "machine_archive_sha256": "b4fabd8c4c383a152e699ca718bc70c7289e0403b190d1759eefdd750814fc3b",
+   "whole_test": "78 of 78 cases passed",
+   "steps": [
+    {
+     "step": 1,
+     "what": "both permits granted, before anything is revoked",
+     "permit_1": "GRANTED",
+     "permit_2": "GRANTED"
+    },
+    {
+     "step": 2,
+     "row": "A",
+     "what": "worker 1 (IPv4) connects and sends, permit 1 live",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 3,
+     "what": "permit 1 revoked",
+     "permit_1": "REVOKED"
+    },
+    {
+     "step": 4,
+     "row": "B",
+     "what": "worker 1 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    },
+    {
+     "step": 5,
+     "row": "C",
+     "what": "worker 2 (IPv6) connects and sends, permit 2 never touched",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 6,
+     "what": "permit 2 revoked",
+     "permit_2": "REVOKED"
+    },
+    {
+     "step": 7,
+     "row": "D",
+     "what": "worker 2 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    }
+   ],
+   "race_udp_ipv4": {
+    "arrived_at_the_peer": 35118,
+    "last_packet_arrived_microseconds_after_the_revoke_began": 119,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 589,
+    "revoke_took_microseconds": 709,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   },
+   "race_tcp_ipv6": {
+    "arrived_at_the_peer": 9010,
+    "last_packet_arrived_microseconds_after_the_revoke_began": 2,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 658,
+    "revoke_took_microseconds": 661,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   }
+  },
+  {
+   "machine": 16,
+   "os": "Ubuntu 26.04",
+   "kernel": "7.0.0-31-generic",
+   "started_utc": "2026-12-01T17:59:39Z",
+   "finished_utc": "2026-12-01T18:01:49Z",
+   "full_record_sha256": "06a07d2379a7b12b0cad0cab59eb61610b4cb1f8dd1fadc47ac6fafe64bfe9d4",
+   "machine_archive_sha256": "e5f0c70e7ae4b8ec2d699df7702244836a32113be53230511bac52249c73c508",
+   "whole_test": "78 of 78 cases passed",
+   "steps": [
+    {
+     "step": 1,
+     "what": "both permits granted, before anything is revoked",
+     "permit_1": "GRANTED",
+     "permit_2": "GRANTED"
+    },
+    {
+     "step": 2,
+     "row": "A",
+     "what": "worker 1 (IPv4) connects and sends, permit 1 live",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 3,
+     "what": "permit 1 revoked",
+     "permit_1": "REVOKED"
+    },
+    {
+     "step": 4,
+     "row": "B",
+     "what": "worker 1 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    },
+    {
+     "step": 5,
+     "row": "C",
+     "what": "worker 2 (IPv6) connects and sends, permit 2 never touched",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 6,
+     "what": "permit 2 revoked",
+     "permit_2": "REVOKED"
+    },
+    {
+     "step": 7,
+     "row": "D",
+     "what": "worker 2 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    }
+   ],
+   "race_udp_ipv4": {
+    "arrived_at_the_peer": 28081,
+    "last_packet_arrived_microseconds_after_the_revoke_began": 85,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 569,
+    "revoke_took_microseconds": 654,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   },
+   "race_tcp_ipv6": {
+    "arrived_at_the_peer": 9402,
+    "last_packet_arrived_microseconds_after_the_revoke_began": -12,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 848,
+    "revoke_took_microseconds": 837,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   }
+  },
+  {
+   "machine": 17,
+   "os": "Ubuntu 26.04",
+   "kernel": "7.0.0-31-generic",
+   "started_utc": "2026-12-01T18:02:22Z",
+   "finished_utc": "2026-12-01T18:04:33Z",
+   "full_record_sha256": "995bb4f3901044325504000e48782e806e8b5279758d07c4e5b55e45685d6f7b",
+   "machine_archive_sha256": "e33ca1b22642171c1642893e741ad92d36b08c9782eac748b38b2260650dac60",
+   "whole_test": "78 of 78 cases passed",
+   "steps": [
+    {
+     "step": 1,
+     "what": "both permits granted, before anything is revoked",
+     "permit_1": "GRANTED",
+     "permit_2": "GRANTED"
+    },
+    {
+     "step": 2,
+     "row": "A",
+     "what": "worker 1 (IPv4) connects and sends, permit 1 live",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 3,
+     "what": "permit 1 revoked",
+     "permit_1": "REVOKED"
+    },
+    {
+     "step": 4,
+     "row": "B",
+     "what": "worker 1 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    },
+    {
+     "step": 5,
+     "row": "C",
+     "what": "worker 2 (IPv6) connects and sends, permit 2 never touched",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 6,
+     "what": "permit 2 revoked",
+     "permit_2": "REVOKED"
+    },
+    {
+     "step": 7,
+     "row": "D",
+     "what": "worker 2 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    }
+   ],
+   "race_udp_ipv4": {
+    "arrived_at_the_peer": 30236,
+    "last_packet_arrived_microseconds_after_the_revoke_began": 121,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 611,
+    "revoke_took_microseconds": 732,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   },
+   "race_tcp_ipv6": {
+    "arrived_at_the_peer": 10056,
+    "last_packet_arrived_microseconds_after_the_revoke_began": -7,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 713,
+    "revoke_took_microseconds": 706,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   }
+  },
+  {
+   "machine": 18,
+   "os": "Ubuntu 26.04",
+   "kernel": "7.0.0-31-generic",
+   "started_utc": "2026-12-01T18:05:36Z",
+   "finished_utc": "2026-12-01T18:07:46Z",
+   "full_record_sha256": "cb0129efd8cc9df386645cd351774714a5939d3e2cf0d25e962e0ee87ead0783",
+   "machine_archive_sha256": "ac22e6c1b325491f06cf2d2e8bd5908c505fc0f122c3eae6e14326301b153285",
+   "whole_test": "78 of 78 cases passed",
+   "steps": [
+    {
+     "step": 1,
+     "what": "both permits granted, before anything is revoked",
+     "permit_1": "GRANTED",
+     "permit_2": "GRANTED"
+    },
+    {
+     "step": 2,
+     "row": "A",
+     "what": "worker 1 (IPv4) connects and sends, permit 1 live",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 3,
+     "what": "permit 1 revoked",
+     "permit_1": "REVOKED"
+    },
+    {
+     "step": 4,
+     "row": "B",
+     "what": "worker 1 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    },
+    {
+     "step": 5,
+     "row": "C",
+     "what": "worker 2 (IPv6) connects and sends, permit 2 never touched",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 6,
+     "what": "permit 2 revoked",
+     "permit_2": "REVOKED"
+    },
+    {
+     "step": 7,
+     "row": "D",
+     "what": "worker 2 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    }
+   ],
+   "race_udp_ipv4": {
+    "arrived_at_the_peer": 28126,
+    "last_packet_arrived_microseconds_after_the_revoke_began": 76,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 593,
+    "revoke_took_microseconds": 670,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   },
+   "race_tcp_ipv6": {
+    "arrived_at_the_peer": 9254,
+    "last_packet_arrived_microseconds_after_the_revoke_began": -78,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 758,
+    "revoke_took_microseconds": 681,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   }
+  },
+  {
+   "machine": 19,
+   "os": "Ubuntu 26.04",
+   "kernel": "7.0.0-31-generic",
+   "started_utc": "2026-12-01T18:08:29Z",
+   "finished_utc": "2026-12-01T18:10:40Z",
+   "full_record_sha256": "d48054cc9035fadebf4ab7a02746d8444697706b697da4bf90c7736f99579d5f",
+   "machine_archive_sha256": "bc02d84dd147fc54e7f61cdcac02dae9803729c0946846eff1409f5e58ae1105",
+   "whole_test": "78 of 78 cases passed",
+   "steps": [
+    {
+     "step": 1,
+     "what": "both permits granted, before anything is revoked",
+     "permit_1": "GRANTED",
+     "permit_2": "GRANTED"
+    },
+    {
+     "step": 2,
+     "row": "A",
+     "what": "worker 1 (IPv4) connects and sends, permit 1 live",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 3,
+     "what": "permit 1 revoked",
+     "permit_1": "REVOKED"
+    },
+    {
+     "step": 4,
+     "row": "B",
+     "what": "worker 1 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    },
+    {
+     "step": 5,
+     "row": "C",
+     "what": "worker 2 (IPv6) connects and sends, permit 2 never touched",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 6,
+     "what": "permit 2 revoked",
+     "permit_2": "REVOKED"
+    },
+    {
+     "step": 7,
+     "row": "D",
+     "what": "worker 2 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    }
+   ],
+   "race_udp_ipv4": {
+    "arrived_at_the_peer": 24448,
+    "last_packet_arrived_microseconds_after_the_revoke_began": -49,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 670,
+    "revoke_took_microseconds": 621,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   },
+   "race_tcp_ipv6": {
+    "arrived_at_the_peer": 9749,
+    "last_packet_arrived_microseconds_after_the_revoke_began": 101,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 539,
+    "revoke_took_microseconds": 640,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   }
+  },
+  {
+   "machine": 20,
+   "os": "Ubuntu 26.04",
+   "kernel": "7.0.0-31-generic",
+   "started_utc": "2026-12-01T18:11:19Z",
+   "finished_utc": "2026-12-01T18:13:30Z",
+   "full_record_sha256": "39e6f72f0a51a5d4eaeec7c4634f54d3923560ae6156b5036cd87dad7cc9f4df",
+   "machine_archive_sha256": "dee484a807ee4d6a079c0a8690b258eca195cf6fef6274d59325ab60ec3511eb",
+   "whole_test": "78 of 78 cases passed",
+   "steps": [
+    {
+     "step": 1,
+     "what": "both permits granted, before anything is revoked",
+     "permit_1": "GRANTED",
+     "permit_2": "GRANTED"
+    },
+    {
+     "step": 2,
+     "row": "A",
+     "what": "worker 1 (IPv4) connects and sends, permit 1 live",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 3,
+     "what": "permit 1 revoked",
+     "permit_1": "REVOKED"
+    },
+    {
+     "step": 4,
+     "row": "B",
+     "what": "worker 1 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    },
+    {
+     "step": 5,
+     "row": "C",
+     "what": "worker 2 (IPv6) connects and sends, permit 2 never touched",
+     "worker": "SENT",
+     "receiver": "ARRIVED"
+    },
+    {
+     "step": 6,
+     "what": "permit 2 revoked",
+     "permit_2": "REVOKED"
+    },
+    {
+     "step": 7,
+     "row": "D",
+     "what": "worker 2 sends again on the connection that is still open",
+     "worker": "SENT",
+     "receiver": "NOTHING_ARRIVED"
+    }
+   ],
+   "race_udp_ipv4": {
+    "arrived_at_the_peer": 30154,
+    "last_packet_arrived_microseconds_after_the_revoke_began": 97,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 650,
+    "revoke_took_microseconds": 748,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   },
+   "race_tcp_ipv6": {
+    "arrived_at_the_peer": 8132,
+    "last_packet_arrived_microseconds_after_the_revoke_began": 33,
+    "last_packet_arrived_microseconds_before_the_revoke_returned": 700,
+    "revoke_took_microseconds": 734,
+    "arrived_after_the_revoke_returned": 0,
+    "sent_after_the_revoke_returned_and_arrived": 0,
+    "frames_the_tap_lost": 0,
+    "tap_had_read_everything": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+Terms for the records
+
+Copyright (c) 2026 Final Boss Technology, Inc.
+
+These terms cover everything in this repo except the two checkers, check.py and second-permit-and-stop-time/check_stop.py. Those are under LICENSE.
+
+You may download, keep, read and check these records. You may share unchanged copies. You may quote from them, including in test sets, standards and
+published work. Credit Final Boss Technology, Inc. when you do.
+
+Don't pass off a changed copy as the original.
+
+All other rights are reserved. Nothing here gives a license to any patent or trademark, or to the FinalBoss gate, which isn't in this repo.
+
+The records are provided as is, with no warranty of any kind.

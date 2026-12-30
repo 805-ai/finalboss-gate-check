@@ -60,6 +60,13 @@ Test build. No hardware attestation on these machines.
 | `record/SHA256SUMS.txt` | The record list of November 18 (its fingerprint is on the proof sheet) |
 | `record/run/HUND_SUMMARY.json` | The run summary (its fingerprint is on the proof sheet too) |
 | `record/box_out/NNN_a1_out_nokeys.tgz` | One machine's record each, 100 in all: receipts, connections, public keys, kernel test, logs. Private keys are not in here. |
+| `second-permit-and-stop-time/` | A second permit that stays live, and the time to stop: 20 more machines, December 1, with their own checker |
+| `LICENSE`, `RECORD-TERMS.txt` | What you may do with the checkers and with the records |
 | `BUNDLE_SHA256SUMS.txt` | The fingerprint of every file in this folder |
+
+## License
+
+The two checkers are under the BSD 3-Clause Clear License, in `LICENSE`. The records are under `RECORD-TERMS.txt`: check them, share them
+unchanged, quote them, and credit Final Boss Technology, Inc. Neither one gives a license to any patent.
 
 Questions, or the full records under NDA: abraham@finalbosstech.com. FinalBoss Technology Inc. No receipt, no run.
