@@ -39,11 +39,18 @@ Each machine ran it twice, once over UDP and once over TCP.
 
 The clock starts at the revoke call on the machine. The time it takes a person or another system to ask for the revoke isn't in here.
 
-The same race also ran on our own two test machines, November 22 to December 2, and 39 of those gave a reading. The slowest last arrival
-there was 5.19 ms. Nothing arrived after the call returned there either. Those runs aren't in this record.
+The same race also ran on our own two test machines, November 22 to December 2. Of 46 races on record, 39 gave a reading. In 5, nothing reached
+the receiver to time, and 2 didn't run. The slowest last arrival was 5.19 ms, and none of the 39 had anything arrive after the call returned.
+Those runs aren't in this record.
 
 ## Limits
 
+- The UDP sender gives up after 50 refused sends in a row, and the TCP sender after 3. Going by the times on the refusal receipts, we estimate
+  the UDP sender had already given up when the revoke call returned on 17 of the 20 machines. So for UDP, the 0 in the last line of the table
+  proves less than it sounds like. For TCP we can't tell from the record when the sender gave up. The speed isn't affected: the UDP sender was
+  still pushing when the stop landed, and its next 50 sends were all refused. Rows B and D are sends made after the revoke. (Added December 30, 2026.)
+- Worker 2 connects after permit 1 is revoked. That shows a second permit still works, not that a connection already open on it keeps going.
+  (Added December 30, 2026.)
 - Scripted workers, no AI model.
 - The rows are sent over loopback. The races go over a virtual link to a separate receiver on the same machine.
 - Worker 1 is on IPv4 and worker 2 is on IPv6.
