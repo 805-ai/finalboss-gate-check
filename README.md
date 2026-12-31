@@ -62,6 +62,7 @@ Test build. No hardware attestation on these machines.
 | `record/box_out/NNN_a1_out_nokeys.tgz` | One machine's record each, 100 in all: receipts, connections, public keys, kernel test, logs. Private keys are not in here. |
 | `second-permit-and-stop-time/` | A second permit that stays live, and the time to stop: 20 more machines, December 1, with their own checker |
 | `stop-time-while-still-sending/` | The time to stop again, with the sender pushing for a full second past it: two machines, December 31, raw logs and their own checker |
+| `short-sealed-run/` | A short sealed run of our signed build 7.2.1, December 31, on an NVIDIA H100 in an Intel TDX confidential machine: what Intel and NVIDIA signed, and a checker for it |
 | `LICENSE`, `RECORD-TERMS.txt` | What you may do with the checkers and with the records |
 | `BUNDLE_SHA256SUMS.txt` | The fingerprint of every file in this folder |
 

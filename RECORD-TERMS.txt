@@ -2,8 +2,12 @@ Terms for the records
 
 Copyright (c) 2026 Final Boss Technology, Inc.
 
-These terms cover everything in this repo except the four checker files: check.py, second-permit-and-stop-time/check_stop.py,
-stop-time-while-still-sending/check.py and stop-time-while-still-sending/check_rerun.py. Those are under LICENSE.
+These terms cover everything in this repo except the five checker files: check.py, second-permit-and-stop-time/check_stop.py,
+stop-time-while-still-sending/check.py, stop-time-while-still-sending/check_rerun.py and short-sealed-run/check_hardware.py.
+Those are under LICENSE.
+
+The quotes, tables, answers and public keys in short-sealed-run/hardware were signed or published by Intel and NVIDIA. They are
+copied here as issued, and we claim no copyright in them.
 
 You may download, keep, read and check these records. You may share unchanged copies. You may quote from them, including in test sets, standards and
 published work. Credit Final Boss Technology, Inc. when you do.
