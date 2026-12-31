@@ -67,7 +67,7 @@ Intel updates its tables, so a later answer can differ from the one it gave that
 - **What the statements were made for.** Every pair was made for its own one-time values. What's behind them stays private. You can't see
   that part, and you can't match Intel's half to NVIDIA's from here. The full bundles let you do both, and those are what VoltageGPU ran
   its verifier on. Their fingerprints are in `hardware/HARDWARE_LIST.txt`.
-- **Anything longer than 12 minutes.** We don't have a longer sealed run of this build.
+- **Anything longer than 12 minutes.** This is our first sealed run, with longer sealed runs next.
 - **Post-quantum hardware evidence.** Intel and NVIDIA sign with classical keys. ML-DSA-87 is on our receipts.
 
 ## What is in here
