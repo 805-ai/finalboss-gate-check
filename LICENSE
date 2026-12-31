@@ -1,4 +1,4 @@
-This license covers two files: check.py and second-permit-and-stop-time/check_stop.py.
+This license covers four files: check.py, second-permit-and-stop-time/check_stop.py, stop-time-while-still-sending/check.py and stop-time-while-still-sending/check_rerun.py.
 Everything else in this repo is under RECORD-TERMS.txt.
 
 The Clear BSD License

@@ -1,0 +1,40 @@
+{
+ "about": "Time to stop, with the sender still sending: raw records",
+ "plan_sha256": "207686d799b4d63b0c811e8fab24b1e2a6eb9eee0a2fa0b078ae38e86d89338f",
+ "tryout": false,
+ "machine": "rented-u2604",
+ "os": "Ubuntu 26.04.1 LTS",
+ "kernel": "7.0.0-31-generic",
+ "cpus": 4,
+ "cases": "B,C,D1,D2",
+ "protos": "udp,tcp",
+ "runs_of_each": 10,
+ "tool_sha256": {
+  "run_stop.py": "eb9a8a2934cd7a8f9aabdb02ea68ae52400ea5e18caab4d4dcce97becd22cbcc",
+  "fbst_send": "8652fac2b4a5985df03cb876e44dc123bdc288e4ffabcf221f347e78b64a15f3",
+  "fbst_recv": "dcadc68b54a1f5e5859f5243c831cdeca1c190515875e2ea587ab2fbe2762517",
+  "fbst_send.c": "9c4cc3208b1e6bc6f03b958e46920957aed199ad042c1bb6568adf04181752dd",
+  "fbst_recv.c": "cffb120cf8de5f3c0a9184b3997c082bef78a49861c3be30676b3e12af43bb75",
+  "fbst.h": "adaf59a81091fdac75d3722d53050be957a3b071c5ff5cb203fab39f8f56be36",
+  "check_rerun.py": "d106b459c93f101dbecbf0ec8fba05e443be8c53a1ee160432ce7f3373bdd11f"
+ },
+ "started_utc": "2026-12-31T17:39:48Z",
+ "time_sync_running": [],
+ "clock": {
+  "samples": 10000,
+  "slowest_clock_read_ns": 43181,
+  "slowest_logged_try_ns": 16790,
+  "clock_error_ns": 50000
+ },
+ "gate": {
+  "kind": "FinalBoss gate, installed from the signed release",
+  "bundle_sha256": "8232950e03b9f08ca3f413ad0f857952e2ffec2a8334eaa72e143559c1c770ac"
+ },
+ "finished_utc": "2026-12-31T18:13:32Z",
+ "clock_error_at_the_end": {
+  "samples": 10000,
+  "slowest_clock_read_ns": 10421,
+  "slowest_logged_try_ns": 11260,
+  "clock_error_ns": 50000
+ }
+}

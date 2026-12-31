@@ -49,6 +49,7 @@ Those runs aren't in this record.
   the UDP sender had already given up when the revoke call returned on 17 of the 20 machines. So for UDP, the 0 in the last line of the table
   proves less than it sounds like. For TCP we can't tell from the record when the sender gave up. The speed isn't affected: the UDP sender was
   still pushing when the stop landed, and its next 50 sends were all refused. Rows B and D are sends made after the revoke. (Added December 30, 2026.)
+- We ran it again on December 31, 2026, with the sender pushing for a full second past the return. That's in `../stop-time-while-still-sending/`.
 - Worker 2 connects after permit 1 is revoked. That shows a second permit still works, not that a connection already open on it keeps going.
   (Added December 30, 2026.)
 - Scripted workers, no AI model.

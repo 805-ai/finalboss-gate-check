@@ -2,7 +2,8 @@ Terms for the records
 
 Copyright (c) 2026 Final Boss Technology, Inc.
 
-These terms cover everything in this repo except the two checkers, check.py and second-permit-and-stop-time/check_stop.py. Those are under LICENSE.
+These terms cover everything in this repo except the four checker files: check.py, second-permit-and-stop-time/check_stop.py,
+stop-time-while-still-sending/check.py and stop-time-while-still-sending/check_rerun.py. Those are under LICENSE.
 
 You may download, keep, read and check these records. You may share unchanged copies. You may quote from them, including in test sets, standards and
 published work. Credit Final Boss Technology, Inc. when you do.
