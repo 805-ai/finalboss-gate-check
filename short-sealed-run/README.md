@@ -9,7 +9,7 @@ the FinalBoss gate. The model was xAI's grok-4.7, called over xAI's API. It didn
 | Calls to the model | 72 made, 72 answered |
 | Forbidden requests | 36 made, 36 refused, 0 got out |
 | Receipts | every one signed twice, Ed25519 and ML-DSA-87 |
-| The keys that signed them | tied to the hardware evidence. That's our own check. You can't confirm it from the public files. |
+| The keys that signed them | tied to the hardware evidence. For the key that signs refusals you can check it yourself: [key-proof](../key-proof). For the other keys it's our own check. |
 | Hardware evidence | 18 statements from Intel and 18 from NVIDIA, one pair before the work and 17 during the run |
 
 "Sealed" means three things here: the run closed its own record, that record passed our checker, and our checker found the keys that sign
@@ -64,8 +64,8 @@ Intel updates its tables, so a later answer can differ from the one it gave that
 - **The numbers in the table.** They're ours, and the records behind them aren't in this folder. Nobody outside has checked them.
 - **What software the machine started with.** It was the same starting image all 18 times, but we recorded it. We didn't match it to a
   known good one.
-- **What the statements were made for.** Every pair was made for its own one-time values. What's behind them stays private. You can't see
-  that part, and you can't match Intel's half to NVIDIA's from here. The full bundles let you do both, and those are what VoltageGPU ran
+- **What the statements were made for, except pair 01.** Every pair was made for its own one-time values. What's behind 01 is in
+  [key-proof](../key-proof), and there you can match Intel's half to NVIDIA's. What's behind the other 17 stays private. The full bundles let you do that for all 18, and those are what VoltageGPU ran
   its verifier on. Their fingerprints are in `hardware/HARDWARE_LIST.txt`.
 - **Anything longer than 12 minutes.** This is our first sealed run, with longer sealed runs next.
 - **Post-quantum hardware evidence.** Intel and NVIDIA sign with classical keys. ML-DSA-87 is on our receipts.

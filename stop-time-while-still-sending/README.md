@@ -106,7 +106,8 @@ Before the counted runs we tried the tool out. Try-outs don't count, but anythin
 - In `run.json`, what our own permit tool printed is taken out of the public copy, and `machine.json` leaves out a few internal names and fingerprints. Nothing else was changed.
   You can't check the removed text yourself. The count doesn't use it, except to see that a control had no revoke. `AS_RECORDED.sha256` has the fingerprint of every file as it left the machine.
 - `check_rerun.py` is the checker we locked before run 1 (sha256 `d106b459c93f101dbecbf0ec8fba05e443be8c53a1ee160432ce7f3373bdd11f`) with two comments and one message about case E reworded. No rule changed.
-- The sender's source isn't in the pack. You can recount our logs, but you can't rerun our test from here.
+- The source of the sender and the receiver is in `source/`, added after the run. They're the exact files whose SHA-256 `machine.json` names. The program that starts
+  them and pulls the permit isn't here, because it talks to our gate. To rerun the test you need your own gate and your own starter.
 
 Gate release: build 7.2.1, bundle sha256 `8232950e03b9f08ca3f413ad0f857952e2ffec2a8334eaa72e143559c1c770ac`.
 Rules: `207686d799b4d63b0c811e8fab24b1e2a6eb9eee0a2fa0b078ae38e86d89338f` (the plan) and

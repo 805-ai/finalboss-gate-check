@@ -2,7 +2,8 @@ Terms for the records
 
 Copyright (c) 2026 Final Boss Technology, Inc.
 
-These terms cover everything in this repo except the five checker files: check.py, second-permit-and-stop-time/check_stop.py,
+These terms cover everything in this repo except the six checker files and the source of the test sender and receiver: key-proof/check_keys.py,
+stop-time-while-still-sending/source/fbst_send.c, stop-time-while-still-sending/source/fbst_recv.c, stop-time-while-still-sending/source/fbst.h, check.py, second-permit-and-stop-time/check_stop.py,
 stop-time-while-still-sending/check.py, stop-time-while-still-sending/check_rerun.py and short-sealed-run/check_hardware.py.
 Those are under LICENSE.
 

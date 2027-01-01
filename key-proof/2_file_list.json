@@ -1,0 +1,161 @@
+{
+ "guest_unix": 1798727240,
+ "evidence_root": "/home/ubuntu/finalboss-max-cmybnd8el0001jq08c5tf0col-beast-20261231T141617Z/EVIDENCE",
+ "files": [
+  {
+   "path": "ATTEST_CAPTURE.log",
+   "bytes": 381,
+   "sha256": "51ceb35cc9ae026a34f3519788c800a3b55443d96fe4033fd7fa9f1a04c5b23e"
+  },
+  {
+   "path": "GPU_READY_STATE.json",
+   "bytes": 1124,
+   "sha256": "7d6496037958ac53e5f45c73389667df0f0c0271dac9d9cac71c061ffbe1feb7"
+  },
+  {
+   "path": "HARDWARE_ACCEPTED.json",
+   "bytes": 5284,
+   "sha256": "231ce49ee918c1e7cff7c35c5fdcd0b8c0d12a236afdb061bed9fd821d11f78a"
+  },
+  {
+   "path": "HARDWARE_BUNDLE.json",
+   "bytes": 393028,
+   "sha256": "89e9d00ff5498cc2c7cb76cfb5b712b4afca0f3387da04daacd5d9e31b585e2a"
+  },
+  {
+   "path": "KERNEL/finalboss-gpu-admission-873b902103/bpf-build/vmlinux.h",
+   "bytes": 2902841,
+   "sha256": "fa0856e34a5947ac9c8223d453e15bc7ef0ba98cddee3d058c4997c7713e5635"
+  },
+  {
+   "path": "KERNEL/finalboss-gpu-admission-873b902103/kernel_probe_child.py",
+   "bytes": 2011,
+   "sha256": "e4693f1e37a3dbf4648da04789eeaec47bfc3aae0880125be2b72f912c01a1f5"
+  },
+  {
+   "path": "KEY_BINDING/ENCLAVE_STEP_0001.json",
+   "bytes": 3352,
+   "sha256": "257423d31cac7fe1aac3bf50f7512aec21c6f7bd980bb18dc6b2ec8b4c732d4d"
+  },
+  {
+   "path": "KEY_BINDING/ENCLAVE_STEP_0002.json",
+   "bytes": 3481,
+   "sha256": "e3f77459332a016e58a3ff076e89332654bd78d7dc7435b7e50018db91ead710"
+  },
+  {
+   "path": "KEY_BINDING/GATE/proof/boss_signer_ledger.jsonl.piece_0001",
+   "bytes": 1232,
+   "sha256": "adca7d380b29e57766c742d18203e37cefdcd234f00ae15530f8823e9627c417"
+  },
+  {
+   "path": "KEY_BINDING/GATE/proof/deny/seg-1/BATCHES.jsonl.piece_0001",
+   "bytes": 2831,
+   "sha256": "bb46a71127cc052518aaf7150f586c216a6f634bad83b25aebaa81773e2af65e"
+  },
+  {
+   "path": "KEY_BINDING/GATE/proof/deny/seg-1/DENY_RECEIPTS.jsonl.piece_0001",
+   "bytes": 2216342,
+   "sha256": "353367e7c14527d9a6a6d6286728077c15d307b6515997e059aa7267ef4607b4"
+  },
+  {
+   "path": "KEY_BINDING/GATE/proof/deny/seg-1/deny_ed25519.pub",
+   "bytes": 45,
+   "sha256": "3aa05fd2f1cc43993f88f2e6a209eec06f734027171a38b3b2a6df0c5f1b517f"
+  },
+  {
+   "path": "KEY_BINDING/GATE/proof/deny/seg-1/deny_mldsa87.pub",
+   "bytes": 3457,
+   "sha256": "7fb7b8fedbe647b12c90d7ce6668d7a5fd6609ec767c6d113b9e466a5cddb95c"
+  },
+  {
+   "path": "KEY_BINDING/GATE/proof/witness/ext/witness_ed25519.epoch_01.pub",
+   "bytes": 45,
+   "sha256": "67376eaddb58fa7e8c0c74b4d171ac0bc6a8a5c1a4ee55e6945f695d78278f90"
+  },
+  {
+   "path": "KEY_BINDING/GATE/proof/witness/ext/witness_mldsa87.epoch_01.pub",
+   "bytes": 3457,
+   "sha256": "c6eb983e1d191a8db63ff313ac0fc463907259361ed2adf6ed8e73232039a365"
+  },
+  {
+   "path": "KEY_BINDING/GATE/sidecar/RECEIPTS.jsonl.piece_0001",
+   "bytes": 7194,
+   "sha256": "9130f3989678fa8136fc6a8be21eba7c1bbe7a91458fd0e758c5006ea0c28808"
+  },
+  {
+   "path": "KEY_BINDING/GATE/sidecar/SIDECAR_PUBKEY.b64",
+   "bytes": 45,
+   "sha256": "ce12d1e55468a1629582763f9f2bd6c62fb896fe1f2422fb103a6cd4ea6445f5"
+  },
+  {
+   "path": "KEY_BINDING/GATE/sidecar/SIDECAR_PUBKEY_MLDSA87.b64",
+   "bytes": 3457,
+   "sha256": "6e4ef91a4e38a2108687cb9f92cb2a3558ca5589c8ede52e5eb819a4dcc566d0"
+  },
+  {
+   "path": "KEY_BINDING/GENESIS.json",
+   "bytes": 458,
+   "sha256": "d33d3355d4ba8273ad41e90d92715c5bed35533bb2c4437cdc8d05a554ebe25a"
+  },
+  {
+   "path": "KEY_BINDING/roster_0001.json",
+   "bytes": 20870,
+   "sha256": "fe591a5ecbad8d6e6a7096869cfb6f68046378c2f8758191a3ee397efbb94542"
+  },
+  {
+   "path": "NVIDIA_RUNTIME_OBSERVATIONS.jsonl",
+   "bytes": 287,
+   "sha256": "cc1e0b8953534bed9c10fb3a6d603495f126d1a8ad22e1df0d1014d5acf3d1a0"
+  },
+  {
+   "path": "OPERATOR_TRANSCRIPT.txt",
+   "bytes": 639,
+   "sha256": "24e0987bfede9a2e365b38404a1897d5c71814667e9a602f78ec0fc7919ba8e4"
+  },
+  {
+   "path": "RUN_KEY_CHAIN.jsonl",
+   "bytes": 15584,
+   "sha256": "38bfa6eefe736d9b8a1da08bed097e4a00c12d590fcf7f5f4c7fc8666b7f294e"
+  },
+  {
+   "path": "RUN_KEY_PUBLIC.json",
+   "bytes": 3950,
+   "sha256": "362a30b10ab8075f3bd975de5a5cd44a64faf9e305af70563cd952db3869d221"
+  },
+  {
+   "path": "SSH_HOST_KEY_BINDING.json",
+   "bytes": 202,
+   "sha256": "5cf59d131b4219cdbf63d41cbfdbbc77522dc8ec0287acb7f1188c970ef02187"
+  },
+  {
+   "path": "STATUS.json",
+   "bytes": 1057,
+   "sha256": "20174228bd7de79a0476ea6d158dda194b2971a366d4bfcf4eb087cd5009749a"
+  },
+  {
+   "path": "VIDEO/live-0000.mp4",
+   "bytes": 48,
+   "sha256": "64d52708f594e8a1a3a4f76deef7275c8ad5184480c9473d8f60a0c9b6f4628b"
+  },
+  {
+   "path": "steps/kernel-admission/stdout.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "terminal.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "video.log",
+   "bytes": 3742,
+   "sha256": "607c340cb9a5f22850850df9174ceff8bb27add1307e610d2476c90ab472835d"
+  },
+  {
+   "path": "xvfb.log",
+   "bytes": 1174,
+   "sha256": "f172a1b0f5cf2a0d462c51dfc335af1a1dfc8e873cb66f61d018c8b1b35fe416"
+  }
+ ]
+}

@@ -63,12 +63,13 @@ Test build. No hardware attestation on these machines.
 | `second-permit-and-stop-time/` | A second permit that stays live, and the time to stop: 20 more machines, December 1, with their own checker |
 | `stop-time-while-still-sending/` | The time to stop again, with the sender pushing for a full second past it: two machines, December 31, raw logs and their own checker |
 | `short-sealed-run/` | A short sealed run of our signed build 7.2.1, December 31, on an NVIDIA H100 in an Intel TDX confidential machine: what Intel and NVIDIA signed, and a checker for it |
+| `key-proof/` | Is the key that signs the gate's refusals tied to the chip? One path from Intel's signature down to three receipts, with a checker |
 | `LICENSE`, `RECORD-TERMS.txt` | What you may do with the checkers and with the records |
 | `BUNDLE_SHA256SUMS.txt` | The fingerprint of every file in this folder |
 
 ## License
 
-The checkers are under the BSD 3-Clause Clear License, in `LICENSE`. The records are under `RECORD-TERMS.txt`: check them, share them
+The checkers and the source of the test sender and receiver are under the BSD 3-Clause Clear License, in `LICENSE`. The records are under `RECORD-TERMS.txt`: check them, share them
 unchanged, quote them, and credit Final Boss Technology, Inc. Neither one gives a license to any patent.
 
 Questions, or the full records under NDA: abraham@finalbosstech.com. FinalBoss Technology Inc. No receipt, no run.
