@@ -1,4 +1,4 @@
-This license covers nine files: key-proof/check_keys.py, the three files in stop-time-while-still-sending/source (fbst_send.c, fbst_recv.c and fbst.h), check.py, second-permit-and-stop-time/check_stop.py, stop-time-while-still-sending/check.py, stop-time-while-still-sending/check_rerun.py and short-sealed-run/check_hardware.py.
+This license covers fourteen files: check.py, count_queue.py and the three files in source (hub.py, kid.py and kid_first_set.py), all in stop-time-job-queue, key-proof/check_keys.py, the three files in stop-time-while-still-sending/source (fbst_send.c, fbst_recv.c and fbst.h), check.py, second-permit-and-stop-time/check_stop.py, stop-time-while-still-sending/check.py, stop-time-while-still-sending/check_rerun.py and short-sealed-run/check_hardware.py.
 Everything else in this repo is under RECORD-TERMS.txt.
 
 The Clear BSD License

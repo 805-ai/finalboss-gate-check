@@ -1,0 +1,28 @@
+{
+ "about": "The job queue test: raw records",
+ "set": "first-set-round-1",
+ "runs": 3,
+ "machine A": {
+  "kernel": "6.8.0-139-generic",
+  "kid.py": "81c58f88a2e8856a3aeca062bc03cd29b2ca1b9727323be7a5be6324a612eb3a",
+  "starter, not public": "6409e87a14f66f9fd4da06385bc98461b765e5a81c193814a7e36dd4f8a2121d",
+  "gate": {
+   "kind": "FinalBoss gate, installed from the signed release",
+   "bundle_sha256": "8232950e03b9f08ca3f413ad0f857952e2ffec2a8334eaa72e143559c1c770ac"
+  },
+  "gate left loaded after the runs": []
+ },
+ "machine B": {
+  "kernel": "6.8.0-139-generic",
+  "kid.py": "81c58f88a2e8856a3aeca062bc03cd29b2ca1b9727323be7a5be6324a612eb3a",
+  "starter, not public": "6409e87a14f66f9fd4da06385bc98461b765e5a81c193814a7e36dd4f8a2121d",
+  "gate": {
+   "kind": "FinalBoss gate, installed from the signed release",
+   "bundle_sha256": "8232950e03b9f08ca3f413ad0f857952e2ffec2a8334eaa72e143559c1c770ac"
+  },
+  "gate left loaded after the runs": []
+ },
+ "queue machine": {
+  "hub.py": "76f720559dcd47ea380cf22700fcf055e1f8fa3c6a505b76f18bb63beca62ece"
+ }
+}
